@@ -1,6 +1,11 @@
 # Unity2ThreeJS
 
-Unity / Blender 场景 → ThreeJS 场景转换服务（毕业设计 3D-Layout 配套工具）。
+把 **Unity 工程**（或任意整场景 **GLB**）转换成 **Three.js** 可直接加载的场景包：输出
+`scene.json` + 单位归一化（米 / base-center）的模型库，相同有效内容自动去重只存一份。
+
+技术栈：Node.js（HTTP 服务 + 场景拆分，glTF-Transform 处理几何与材质）· Unity C#（零第三方
+依赖的 GLB 导出器，含左手系→右手系、法线、贴图转换）· Three.js（产物消费端）。
+毕业设计 3D-Layout 场景库的配套工具。
 
 输入一个 **Unity 工程路径**（或任意整场景 **GLB**），输出可直接被 [3D-Layout](../3D-Layout) 加载的：
 
