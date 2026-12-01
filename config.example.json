@@ -1,0 +1,7 @@
+{
+  "port": 8765,
+  "unityHubPaths": ["C:/Program Files/Unity/Hub/Editor"],
+  "unityExe": null,
+  "blenderExe": null,
+  "timeoutMinutes": 15
+}

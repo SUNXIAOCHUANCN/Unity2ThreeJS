@@ -1,0 +1,23 @@
+{
+  "name": "unity2threejs",
+  "version": "0.1.0",
+  "description": "Unity/Blender 场景 → ThreeJS 场景（scene.json + 模型库）转换服务",
+  "type": "module",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/fidelity.test.mjs && node test/run-e2e.mjs",
+    "test:fidelity": "node --test test/fidelity.test.mjs",
+    "test:unity": "node test/run-unity.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.1.0",
+    "@gltf-transform/extensions": "^4.1.0",
+    "@gltf-transform/functions": "^4.1.0",
+    "gl-matrix": "^3.4.3"
+  }
+}

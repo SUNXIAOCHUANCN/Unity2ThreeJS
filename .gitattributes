@@ -1,0 +1,11 @@
+# 统一换行：仓库内以 LF 存储，Windows 批处理保持 CRLF
+* text=auto
+*.bat text eol=crlf
+*.sh  text eol=lf
+*.cs  text
+*.js  text
+*.mjs text
+*.json text
+*.md  text
+*.html text
+*.shader text

@@ -1,0 +1,9 @@
+node_modules/
+test/tmp/
+
+# 本机配置（路径因机器而异，见 config.example.json）
+config.json
+
+# 本地临时验证产物（Unity 编辑器日志等）
+.tmp-verify/
+*.log
