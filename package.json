@@ -4,6 +4,7 @@
   "description": "Unity/Blender 场景 → ThreeJS 场景（scene.json + 模型库）转换服务",
   "type": "module",
   "private": true,
+  "license": "MIT",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",

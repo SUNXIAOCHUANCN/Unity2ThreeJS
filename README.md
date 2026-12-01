@@ -140,3 +140,7 @@ npm run test:unity    # 独立临时 Unity 工程：编译、导出、拆分、�
 - 更新转换器后需重启 Node 服务，从 Unity 工程模式完整重导出。旧 GLB 已丢失的材质参数、
   剪切和实例覆盖无法仅靠重拆分恢复。模型内容改变时生成新目录，并保留旧模型供旧场景引用。
 - 依赖：Node ≥18、本机 Unity 编辑器（仅 Unity 模式）。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 SUNXIAOCHUANCN
